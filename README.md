@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou David Mikael
 
-<!--
-**mkdiass/mkdiass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tecnologia · Desenvolvimento de software · Soluções digitais**
 
-Here are some ideas to get you started:
+Bem-vindo ao meu perfil! Tenho interesse em transformar ideias em soluções digitais úteis, com atenção à clareza, à experiência de uso e à melhoria contínua.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Em foco
+
+- Desenvolvimento de software e interfaces web
+- Soluções práticas para problemas reais
+- Aprendizado contínuo e colaboração
+
+## Tecnologias
+
+JavaScript · TypeScript · HTML · CSS
